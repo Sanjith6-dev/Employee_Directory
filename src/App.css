@@ -1,0 +1,74 @@
+/* Reset and base styles */
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f7f9fb;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+/* App header */
+h1 {
+  text-align: center;
+  margin-top: 30px;
+  color: #222;
+  font-size: 2rem;
+}
+
+/* Directory grid container */
+.directory-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 30px 40px;
+}
+
+/* Employee card */
+.employee-card {
+  background-color: #fff;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.employee-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.12);
+}
+
+/* Profile image */
+.employee-card img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 10px;
+  border: 3px solid #e6e6e6;
+}
+
+/* Name */
+.employee-card h3 {
+  margin: 8px 0 4px;
+  color: #111;
+  font-size: 1.2rem;
+}
+
+/* Title */
+.employee-card p {
+  margin: 0 0 8px;
+  color: #666;
+  font-size: 0.95rem;
+}
+
+/* Email link */
+.employee-card a {
+  color: #007bff;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.employee-card a:hover {
+  text-decoration: underline;
+}
